@@ -70,19 +70,6 @@ Scan the QR code with Expo Go on your phone.
 
 ---
 
-## Build APK
-
-```bash
-npx expo prebuild --platform android --clean
-cd android
-export JAVA_HOME=/path/to/jdk17
-./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
-```
-
-APK at `android/app/build/outputs/apk/release/app-release.apk`
-
----
-
 ## What Makes It Different
 
 Other garbage apps need you to walk up to trash and take a photo. LitterLens finds dumps **remotely from satellite view** — proactive detection at city scale, not reactive point-and-shoot.
